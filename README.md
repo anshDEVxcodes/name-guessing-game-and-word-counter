@@ -1,1 +1,1 @@
-# name-guessing-game-and-word-counter
+# number-guessing-game-and-word-counter
